@@ -369,8 +369,10 @@ If you use PKMC in your research, please cite this repository.
 
 ## Author
 
-Jiaao Wang, [Henkelman Group](https://henkelman.cm.utexas.edu/) @ University of Texas at Austin
+[Jiaao Wang](https://scholar.google.com/citations?user=dY7r5TcAAAAJ&hl=en), [Henkelman Group](https://henkelman.cm.utexas.edu/) @ University of Texas at Austin
+
 
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+

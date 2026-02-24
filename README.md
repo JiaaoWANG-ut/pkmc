@@ -1,6 +1,6 @@
 # PKMC — Probabilistic Kinetic Monte Carlo
 
-Automated saddle point searching framework based on the ASE Dimer method for probabilistic kinetic Monte Carlo simulations.
+Automated saddle point searching/ reaction network searching framework based on the Dimer method for probabilistic kinetic Monte Carlo simulations.
 
 ## Features
 
@@ -375,4 +375,5 @@ If you use PKMC in your research, please cite this repository.
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
 

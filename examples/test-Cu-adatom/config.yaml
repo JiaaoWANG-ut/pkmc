@@ -1,0 +1,31 @@
+calculator:
+  type: emt
+
+dimer:
+  separation: 0.001
+  max_num_rot: 10
+  f_rot_min: 0.02
+  order: 1
+  maximum_translation: 0.1
+  fmax: 0.05
+  fmax_relax: 0.01
+  displacement:
+    method: gauss
+    gauss_std: 0.3
+    number_of_atoms: 3
+    center_element: Cu
+
+scheduler:
+  max_parallel_task: 4
+  saddle_search_dir: saddle_search
+
+promotion:
+  mode: 0
+  min_saddle_search_num: 3
+  saddle_min_energy: 0.01
+  confidence_threshold: 0.3
+  confidence_window: 0.1
+  temperature: 300
+
+runner:
+  loop_interval: 5

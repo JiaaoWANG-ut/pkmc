@@ -1,0 +1,43 @@
+calculator:
+  type: nep
+  model_path: ./nep.txt
+  params: {}
+
+dimer:
+  separation: 0.001
+  max_num_rot: 10
+  f_rot_min: 0.02
+  order: 1
+  maximum_translation: 0.1
+  fmax: 0.05
+  fmax_relax: 0.01
+  displacement:
+    method: gauss
+    gauss_std: 0.3
+    number_of_atoms: 3
+    center_element: Li
+    center_indices: null
+
+scheduler:
+  max_parallel_task: 25
+  saddle_search_dir: saddle_search
+
+promotion:
+  mode: 0
+  min_saddle_search_num: 20
+  saddle_min_energy: 0.1
+  confidence_threshold: 0.8
+  confidence_window: 0.1
+  temperature: 300
+  high_barrier_min: 0.5
+  bayesian:
+    alpha: 0.5
+    beta: 0.5
+    r_mode: one
+    batch_confidence_threshold: 0.90
+    min_barrier_wall: 0.10
+    delta_near: 0.2
+    gamma_dup: 0.7
+
+runner:
+  loop_interval: 10

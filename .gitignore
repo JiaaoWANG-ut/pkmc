@@ -1,0 +1,40 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# Test/runtime artifacts
+saddle_search/
+*.lock
+*.log
+*.traj
+pathway.png
+reaction_pathway.csv
+IS_energy.txt
+init.xyz
+
+# Large model files
+nep-uni.txt
+nep.txt
+*.pt
+
+# Claude
+.claude/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Legacy scripts (migrated to src/pkmc/)
+example/
+pkmc_scripts/
+get_energy_landscape.py
+task_promotor.py
+task_scheduler.py
